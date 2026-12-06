@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PlacementPrep AI
 
 **Personalized + Common Knowledge RAG & Placement Preparation Platform**
@@ -84,3 +85,8 @@ Frontend app available at: `http://localhost:5173`
 
 ## 📄 License
 MIT License.
+=======
+# PlacementPrep-AI
+Personalized AI-powered placement preparation platform using RAG, FastAPI and React.
+>>>>>>> cafd34f9c4fcafae8f487c9e0ff55f8efccc370d
+
